@@ -1,0 +1,14 @@
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\bin\Debug\net8.0\Workshop2_Q6.exe
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\bin\Debug\net8.0\Workshop2_Q6.deps.json
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\bin\Debug\net8.0\Workshop2_Q6.runtimeconfig.json
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\bin\Debug\net8.0\Workshop2_Q6.dll
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\bin\Debug\net8.0\Workshop2_Q6.pdb
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\Workshop2_Q6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\Workshop2_Q6.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\Workshop2_Q6.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\Workshop2_Q6.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\Workshop2_Q6.dll
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\refint\Workshop2_Q6.dll
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\Workshop2_Q6.pdb
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\Workshop2_Q6.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\Workshop2_Q6\Workshop2_Q6\obj\Debug\net8.0\ref\Workshop2_Q6.dll
