@@ -1,0 +1,14 @@
+D:\.net 12\task6\task6\bin\Debug\net8.0\task6.exe
+D:\.net 12\task6\task6\bin\Debug\net8.0\task6.deps.json
+D:\.net 12\task6\task6\bin\Debug\net8.0\task6.runtimeconfig.json
+D:\.net 12\task6\task6\bin\Debug\net8.0\task6.dll
+D:\.net 12\task6\task6\bin\Debug\net8.0\task6.pdb
+D:\.net 12\task6\task6\obj\Debug\net8.0\task6.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net 12\task6\task6\obj\Debug\net8.0\task6.AssemblyInfoInputs.cache
+D:\.net 12\task6\task6\obj\Debug\net8.0\task6.AssemblyInfo.cs
+D:\.net 12\task6\task6\obj\Debug\net8.0\task6.csproj.CoreCompileInputs.cache
+D:\.net 12\task6\task6\obj\Debug\net8.0\task6.dll
+D:\.net 12\task6\task6\obj\Debug\net8.0\refint\task6.dll
+D:\.net 12\task6\task6\obj\Debug\net8.0\task6.pdb
+D:\.net 12\task6\task6\obj\Debug\net8.0\task6.genruntimeconfig.cache
+D:\.net 12\task6\task6\obj\Debug\net8.0\ref\task6.dll

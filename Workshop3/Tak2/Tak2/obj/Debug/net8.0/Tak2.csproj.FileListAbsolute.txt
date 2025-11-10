@@ -1,0 +1,14 @@
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\Tak2.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\Tak2.AssemblyInfoInputs.cache
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\Tak2.AssemblyInfo.cs
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\Tak2.csproj.CoreCompileInputs.cache
+D:\.net 12\Tak2\Tak2\bin\Debug\net8.0\Tak2.exe
+D:\.net 12\Tak2\Tak2\bin\Debug\net8.0\Tak2.deps.json
+D:\.net 12\Tak2\Tak2\bin\Debug\net8.0\Tak2.runtimeconfig.json
+D:\.net 12\Tak2\Tak2\bin\Debug\net8.0\Tak2.dll
+D:\.net 12\Tak2\Tak2\bin\Debug\net8.0\Tak2.pdb
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\Tak2.dll
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\refint\Tak2.dll
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\Tak2.pdb
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\Tak2.genruntimeconfig.cache
+D:\.net 12\Tak2\Tak2\obj\Debug\net8.0\ref\Tak2.dll

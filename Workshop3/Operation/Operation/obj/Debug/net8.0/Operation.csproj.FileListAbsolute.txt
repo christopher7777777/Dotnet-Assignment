@@ -1,0 +1,14 @@
+D:\.net 12\Operation\Operation\bin\Debug\net8.0\Operation.exe
+D:\.net 12\Operation\Operation\bin\Debug\net8.0\Operation.deps.json
+D:\.net 12\Operation\Operation\bin\Debug\net8.0\Operation.runtimeconfig.json
+D:\.net 12\Operation\Operation\bin\Debug\net8.0\Operation.dll
+D:\.net 12\Operation\Operation\bin\Debug\net8.0\Operation.pdb
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\Operation.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\Operation.AssemblyInfoInputs.cache
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\Operation.AssemblyInfo.cs
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\Operation.csproj.CoreCompileInputs.cache
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\Operation.dll
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\refint\Operation.dll
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\Operation.pdb
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\Operation.genruntimeconfig.cache
+D:\.net 12\Operation\Operation\obj\Debug\net8.0\ref\Operation.dll
